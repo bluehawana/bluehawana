@@ -10,7 +10,7 @@ import re
 import urllib.request
 
 USER = "bluehawana"
-COUNT = 5
+COUNT = 8
 SKIP = {
     USER, "bluehawana.github.io", "AnyNewsBot-Python-Epub-TTS-Podcast", "kindle-koreader-mcp-dropbox",
     "python-js-polymarket-tradingbot-ec2", "StockBot-Finviz-Python-Heroku", "smrtmart-go-postgresql",
@@ -18,12 +18,13 @@ SKIP = {
     "skills-resolve-merge-conflicts", "https-github.com-bluehawana-StylingGuide-2-man-js-nanobanana",
     "StylingGuide-2-man-js-nanobanana",
 }
-# Already shown as cards in the Featured repos section.
+# Already shown as cards in the Featured repos section. The four work demos
+# (SupportChatBot, DevBot, ClaimAI, Ops monitoring) are cards too but are
+# deliberately left in the recent list.
 FEATURED = {
     "CoDriver-LLM-TTS-Demo", "Qwen3.827B-SGLang-mpbm5max", "nvidia-nim-switch-python",
     "python-next-invoice-processer", "FleetManagement-DotNet-React-SQLServer",
-    "hybrid-loadbalancer-azure-onprem", "SupportChatBot-RAG-LLM-Demo", "DevBot-Teams-LLM-Demo",
-    "ClaimAI-Agent-Hackathon-Demo", "Ops-Monitoring-Prometheus-Grafana-Demo",
+    "hybrid-loadbalancer-azure-onprem",
     "CV-Bricks-ATS-Generator-Demo", "qwen4-35b-a3b-m5max-eval", "github-portfolio-toolkit",
 }
 README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
@@ -31,7 +32,7 @@ README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
 
 def fetch():
     req = urllib.request.Request(
-        f"https://api.github.com/users/{USER}/repos?type=owner&sort=pushed&per_page=100",
+        f"https://api.github.com/users/{USER}/repos?type=owner&sort=created&direction=desc&per_page=100",
         headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-readme"})
     token = os.environ.get("GITHUB_TOKEN")
     if token:

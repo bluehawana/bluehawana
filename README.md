@@ -116,11 +116,14 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
 <!-- RECENT-REPOS:START -->
+- **[Ops-Monitoring-Prometheus-Grafana-Demo](https://github.com/bluehawana/Ops-Monitoring-Prometheus-Grafana-Demo)**: Ops toolkit for a .NET/IIS app: Prometheus + Grafana, uptime alerts, service watchdog, credential-expiry monitor
+- **[ClaimAI-Agent-Hackathon-Demo](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo)**: AI agent that drafts and pre-checks truck workshop warranty claims. Hackathon prototype, 2nd of 16 teams. Demo write-up
+- **[DevBot-Teams-LLM-Demo](https://github.com/bluehawana/DevBot-Teams-LLM-Demo)**: Teams bot and CLI for first-pass AI review of Azure DevOps pull requests on self-hosted LLMs. Design write-up
+- **[SupportChatBot-RAG-LLM-Demo](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo)**: Self-hosted RAG support assistant (.NET, local LLMs): grounded Confluence answers with honest confidence. Demo write-up
+- **[sleep-mac-sh](https://github.com/bluehawana/sleep-mac-sh)**: Stop MacBook battery drain with the lid closed: find what wakes your Mac in the dark (diagnose.sh) and switch it off on sleep, back on at wake.
+- **[refrigerator-notes-pocketjs](https://github.com/bluehawana/refrigerator-notes-pocketjs)**: E-ink fridge board showing food expiry dates, synced from a receipt-scanning app. PocketBase, ESP32, Expo
+- **[SchartecMove1000-esp32-autopilot-garage](https://github.com/bluehawana/SchartecMove1000-esp32-autopilot-garage)**: ESPHome firmware and Home Assistant config that auto-opens and closes a Schartec Move 1000 garage door from an ESP32
 - **[ichibanbiz-website-onlinesys](https://github.com/bluehawana/ichibanbiz-website-onlinesys)**: Self-hosted restaurant website and ordering system: Stripe and Swish payments, kitchen screen, kiosk. Node.js
-- **[LC105-revival-threejs-next](https://github.com/bluehawana/LC105-revival-threejs-next)**: Browser 3D tribute to classic 4WD icons: Three.js museum gallery and a Dakar arcade rally game, built with Next.js
-- **[DjiMic3-Gemini-Obsidian-VoiceCapsule](https://github.com/bluehawana/DjiMic3-Gemini-Obsidian-VoiceCapsule)**: Transcribe voice recordings with Google Gemini and save them as Obsidian notes, via CLI or a FastAPI web app
-- **[cardealer-kotlin-swift-rust-psql-llm](https://github.com/bluehawana/cardealer-kotlin-swift-rust-psql-llm)**: Used-car report API for Sweden: Rust (Axum) backend with PostgreSQL, Redis and LLM risk and price analysis
-- **[smrtmart-next-cloudflare](https://github.com/bluehawana/smrtmart-next-cloudflare)**: SmrtMart e-commerce on Cloudflare: Hono API and Better Auth on Workers with D1, Stripe checkout, Next.js frontend
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>
