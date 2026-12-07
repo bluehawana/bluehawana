@@ -107,7 +107,7 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-facts-dark.png"><img alt="" src="./assets/icons/head-facts-light.png" height="24" align="top"></picture>&nbsp; Results I can point to
 
-- **Volvo Group HackDay 2026:** 2nd place of 16 teams with an [AI claims agent](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) for workshop invoicers; Volvo Trucks asked for a production rollout.
+- **Volvo Group HackDay 2026:** 2nd place of 16 teams with an [AI claims agent](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) for workshop invoicers, who spent about 26 minutes per claim by hand; Volvo Trucks asked for a production rollout.
 - **Volvo Group:** [first RAG system in my department](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo), used daily by two teams, ticket processing time down 35%. [AI pull-request review](https://github.com/bluehawana/DevBot-Teams-LLM-Demo) cut senior review time from about 6 hours to 60 minutes.
 - **ECARX:** cloud spend down 35% (56,000 to 36,780 SEK a month), deploy time down 60%, MTTR down 35%, and an Android 15 clean build in 7.78 minutes, the company record.
 - **Apps in the stores:** a takeaway-ordering app for a Gothenburg restaurant, published on the App Store and Google Play, plus its staff app and invoice reconciliation.
