@@ -118,9 +118,9 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 <!-- RECENT-REPOS:START -->
 - **[ichibanbiz-website-onlinesys](https://github.com/bluehawana/ichibanbiz-website-onlinesys)**: Self-hosted restaurant website and ordering system: Stripe and Swish payments, kitchen screen, kiosk. Node.js
 - **[LC105-revival-threejs-next](https://github.com/bluehawana/LC105-revival-threejs-next)**: Browser 3D tribute to classic 4WD icons: Three.js museum gallery and a Dakar arcade rally game, built with Next.js
-- **[vibe-business-llm](https://github.com/bluehawana/vibe-business-llm)**: Conversational website and ordering platform for restaurants: Claude site builder, Stripe/Zettle, kitchen screens
-- **[cv-workshop](https://github.com/bluehawana/cv-workshop)**: Workshop for Chinese speakers: build a modular LaTeX CV, compile it on Overleaf and push it to your own GitHub fork
 - **[DjiMic3-Gemini-Obsidian-VoiceCapsule](https://github.com/bluehawana/DjiMic3-Gemini-Obsidian-VoiceCapsule)**: Transcribe voice recordings with Google Gemini and save them as Obsidian notes, via CLI or a FastAPI web app
+- **[cardealer-kotlin-swift-rust-psql-llm](https://github.com/bluehawana/cardealer-kotlin-swift-rust-psql-llm)**: Used-car report API for Sweden: Rust (Axum) backend with PostgreSQL, Redis and LLM risk and price analysis
+- **[smrtmart-next-cloudflare](https://github.com/bluehawana/smrtmart-next-cloudflare)**: SmrtMart e-commerce on Cloudflare: Hono API and Better Auth on Workers with D1, Stripe checkout, Next.js frontend
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>
