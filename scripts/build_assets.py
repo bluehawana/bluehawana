@@ -41,7 +41,7 @@ REPOS = [
      "C# · .NET 10", ["Agents", "Vision", "Automotive"]),
     ("cvbricks", "CV-Bricks-ATS-Generator-Demo",
      "Tailored CVs and cover letters from 56 reusable LaTeX bricks, checked the way an ATS "
-     "reads them. Live web app at jobs.bluehawana.com.",
+     "reads them, with an LLM web app. Used for every application I send.",
      "Python · TypeScript", ["LLM", "LaTeX", "ATS"]),
     ("qwen4-eval", "qwen4-35b-a3b-m5max-eval",
      "Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max: llama.cpp vs MLX, "
