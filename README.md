@@ -8,7 +8,7 @@
 
 Hi, I'm Harvad. I build AI systems and put them in front of real users: the LLM platform underneath, the agents on top, and the web, mobile and in-car apps people actually touch. I work end to end, from sitting with the users and finding the problem to running it in production and owning the incidents and the costs.
 
-Right now I'm a Full-Stack Developer & AI Solution Engineer (consultant) at Volvo Group in Gothenburg. I run an on-premises AI platform and build the internal agents on it: a RAG support bot used daily by two teams, an AI code reviewer, and the CoDriver voice agent prototype for trucks. Before that I was an Infrastructure Engineer at ECARX (automotive infotainment), where I ran the build servers for Android (AOSP) and QNX, cut cloud spend by 35%, and moved Azure AKS to on-premises Kubernetes with zero downtime.
+Right now I'm a Full-Stack Developer & AI Solution Engineer (consultant) at Volvo Group in Gothenburg. I run an on-premises AI platform and build the internal agents on it: a [RAG support bot](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo) used daily by two teams, an [AI code reviewer](https://github.com/bluehawana/DevBot-Teams-LLM-Demo), and the [CoDriver](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) voice agent prototype for trucks. Before that I was an Infrastructure Engineer at ECARX (automotive infotainment), where I ran the build servers for Android (AOSP) and QNX, cut cloud spend by 35%, and moved Azure AKS to on-premises Kubernetes with zero downtime.
 
 **I'm open to my next role** as an AI Platform Engineer, Forward Deployed Engineer or Full-Stack Engineer, especially in automotive, in Gothenburg or remote. [Message me on LinkedIn](https://www.linkedin.com/in/hzl/).
 
@@ -25,11 +25,11 @@ Right now I'm a Full-Stack Developer & AI Solution Engineer (consultant) at Volv
 | If you're hiring for | Look at | What it shows |
 |---|---|---|
 | **AI Platform Engineer** | [Qwen 27B serving gateway](https://github.com/bluehawana/Qwen3.827B-SGLang-mpbm5max) · [NVIDIA NIM Switch](https://github.com/bluehawana/nvidia-nim-switch-python) · [Qwen4 day-one eval](https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval) | Model serving with admission control and metrics, a multi-model gateway, and benchmarks measured on real hardware |
-| **Forward Deployed Engineer** | [CoDriver demo](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) · [Restaurant invoice system](https://github.com/bluehawana/python-next-invoice-processer) | Agents built around how drivers, service desks and fleet offices actually work, and a system built for a real business that uses it every month |
+| **Forward Deployed Engineer** | [SupportChatBot](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo) · [ClaimAI agent](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) · [DevBot](https://github.com/bluehawana/DevBot-Teams-LLM-Demo) · [CoDriver demo](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) | AI built next to the people who use it: support engineers, workshop invoicers, developers and truck drivers, with measured results |
 | **Full-Stack Engineer** | [Fleet Management](https://github.com/bluehawana/FleetManagement-DotNet-React-SQLServer) · [Invoice system](https://github.com/bluehawana/python-next-invoice-processer) · [SmrtMart (Go + Stripe)](https://github.com/bluehawana/smrtmart-backend-go-racknerd) | .NET, Python, Go and TypeScript back ends; Next.js and React front ends; Postgres; payments |
 | **Mobile / app building** | [Ichibangbg on the App Store](https://apps.apple.com/se/app/ichibangbg/id6840530861) · [on Google Play](https://play.google.com/store/apps/details?id=biz.ichiban.app) | A React Native (Expo) ordering app I built and published to both stores, with its staff app and the back end behind it |
-| **Automotive software** | [CoDriver on Android Automotive](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) · [AOSP 15 build on NVMe vs GRAID](https://github.com/bluehawana/android15-aosp-tesing-graid-nvme) | In-cab voice agent on an AAOS head unit for trucks; Android build infrastructure from ECARX |
-| **Platform / DevOps** | [Hybrid failover load balancer](https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem) | Azure + on-prem failover with HAProxy, a .NET controller and Grafana |
+| **Automotive software** | [CoDriver on Android Automotive](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) · [ClaimAI for truck workshops](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) · [AOSP 15 build on NVMe vs GRAID](https://github.com/bluehawana/android15-aosp-tesing-graid-nvme) | In-cab voice agent on an AAOS head unit for trucks; warranty claims for truck workshops; Android build infrastructure from ECARX |
+| **Platform / DevOps** | [Ops monitoring toolkit](https://github.com/bluehawana/Ops-Monitoring-Prometheus-Grafana-Demo) · [Hybrid failover load balancer](https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem) | Prometheus and Grafana, uptime probes, Windows service and credential automation; Azure + on-prem failover with HAProxy |
 
 Upstream contributions: [colibri #147](https://github.com/JustVugg/colibri/pull/147) (merged: fixes "Too many open files" on macOS) · [SGLang #35137](https://github.com/sgl-project/sglang/pull/35137) (MLX backend concurrency on Apple Silicon) · [headroom #5085](https://github.com/headroomlabs-ai/headroom/pull/5085) (merged)
 
@@ -54,21 +54,30 @@ Tool-calling agents, RAG and voice, built next to the people who use them and me
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
 
+**AI in production.** These systems were built for real teams. Their source code is private, so each repo is a write-up with diagrams, and the code can be reviewed on request.
+
 <p>
 <a href="https://github.com/bluehawana/CoDriver-LLM-TTS-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/codriver-dark.png"><img alt="CoDriver-LLM-TTS-Demo: three AI agents on one truck record" src="./assets/repos/codriver-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/bluehawana/Qwen3.827B-SGLang-mpbm5max"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/qwen-gateway-dark.png"><img alt="Qwen3.827B-SGLang-mpbm5max: concurrent serving gateway on Apple Silicon" src="./assets/repos/qwen-gateway-light.png" width="48%"></picture></a>
+<a href="https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/supportbot-dark.png"><img alt="SupportChatBot-RAG-LLM-Demo: self-hosted RAG assistant used daily by two support teams" src="./assets/repos/supportbot-light.png" width="48%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/bluehawana/nvidia-nim-switch-python"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/nim-switch-dark.png"><img alt="nvidia-nim-switch-python: gateway for 180+ NVIDIA NIM models" src="./assets/repos/nim-switch-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/qwen4-eval-dark.png"><img alt="qwen4-35b-a3b-m5max-eval: day-one model benchmarks on a MacBook Pro M5 Max" src="./assets/repos/qwen4-eval-light.png" width="48%"></picture></a>
+<a href="https://github.com/bluehawana/DevBot-Teams-LLM-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/devbot-dark.png"><img alt="DevBot-Teams-LLM-Demo: AI first-pass pull request review in Microsoft Teams" src="./assets/repos/devbot-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/claimai-dark.png"><img alt="ClaimAI-Agent-Hackathon-Demo: warranty-claim agent, HackDay 2026 2nd of 16 teams" src="./assets/repos/claimai-light.png" width="48%"></picture></a>
+</p>
+
+**Platform, full stack and ops**
+
+<p>
+<a href="https://github.com/bluehawana/Qwen3.827B-SGLang-mpbm5max"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/qwen-gateway-dark.png"><img alt="Qwen3.827B-SGLang-mpbm5max: concurrent serving gateway on Apple Silicon" src="./assets/repos/qwen-gateway-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/bluehawana/nvidia-nim-switch-python"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/nim-switch-dark.png"><img alt="nvidia-nim-switch-python: gateway for 180+ NVIDIA NIM models" src="./assets/repos/nim-switch-light.png" width="48%"></picture></a>
 </p>
 <p>
 <a href="https://github.com/bluehawana/python-next-invoice-processer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/invoice-dark.png"><img alt="python-next-invoice-processer: invoice reconciliation for a restaurant in Gothenburg" src="./assets/repos/invoice-light.png" width="48%"></picture></a>&nbsp;
 <a href="https://github.com/bluehawana/FleetManagement-DotNet-React-SQLServer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/fleet-dark.png"><img alt="FleetManagement: .NET 8, Next.js and PostgreSQL on US DOT data" src="./assets/repos/fleet-light.png" width="48%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/hybrid-lb-dark.png"><img alt="hybrid-loadbalancer-azure-onprem: on-prem primary, Azure backup failover" src="./assets/repos/hybrid-lb-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/bluehawana/JobHunter-Python-TypeScript-GmailRestAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/jobhunter-dark.png"><img alt="JobHunter: tailored LaTeX CVs from reusable bricks, scored against ATS keywords" src="./assets/repos/jobhunter-light.png" width="48%"></picture></a>
+<a href="https://github.com/bluehawana/Ops-Monitoring-Prometheus-Grafana-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/ops-dark.png"><img alt="Ops-Monitoring-Prometheus-Grafana-Demo: Prometheus, Grafana and Windows server automation" src="./assets/repos/ops-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/hybrid-lb-dark.png"><img alt="hybrid-loadbalancer-azure-onprem: on-prem primary, Azure backup failover" src="./assets/repos/hybrid-lb-light.png" width="48%"></picture></a>
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-apps-dark.png"><img alt="" src="./assets/icons/head-apps-light.png" height="24" align="top"></picture>&nbsp; Apps I've built and shipped
@@ -91,8 +100,8 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-facts-dark.png"><img alt="" src="./assets/icons/head-facts-light.png" height="24" align="top"></picture>&nbsp; Results I can point to
 
-- **Volvo Group HackDay 2026:** 2nd place of 16 teams with an AI claims agent for workshop invoicers; Volvo Trucks asked for a production rollout.
-- **Volvo Group:** first RAG system in my department, used daily by two teams, ticket processing time down 35%. AI pull-request review cut senior review time from about 6 hours to 60 minutes.
+- **Volvo Group HackDay 2026:** 2nd place of 16 teams with an [AI claims agent](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) for workshop invoicers; Volvo Trucks asked for a production rollout.
+- **Volvo Group:** [first RAG system in my department](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo), used daily by two teams, ticket processing time down 35%. [AI pull-request review](https://github.com/bluehawana/DevBot-Teams-LLM-Demo) cut senior review time from about 6 hours to 60 minutes.
 - **ECARX:** cloud spend down 35% (56,000 to 36,780 SEK a month), deploy time down 60%, MTTR down 35%, and an Android 15 clean build in 7.78 minutes, the company record.
 - **Apps in the stores:** a takeaway-ordering app for a Gothenburg restaurant, published on the App Store and Google Play, plus its staff app and invoice reconciliation.
 - **Certifications:** AWS Solutions Architect Associate · AWS Developer Associate · AWS Data Analytics Specialty · Azure AZ-900 · CNCF scholarship (CKAD).
@@ -100,11 +109,11 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
 <!-- RECENT-REPOS:START -->
+- **[qwen4-35b-a3b-m5max-eval](https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval)**: Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max (128 GB): llama.cpp and MLX, speed, memory and coding-agent tasks, against Qwen3.8-27B
+- **[JobHunter-Python-TypeScript-GmailRestAPI](https://github.com/bluehawana/JobHunter-Python-TypeScript-GmailRestAPI)**: Job application pipeline: reads job alerts from Gmail, builds tailored LaTeX CVs and cover letters from reusable bricks, and scores them against ATS keywords
 - **[sleep-mac-sh](https://github.com/bluehawana/sleep-mac-sh)**: Stop MacBook battery drain with the lid closed: find what wakes your Mac in the dark (diagnose.sh) and switch it off on sleep, back on at wake.
 - **[cv-workshop](https://github.com/bluehawana/cv-workshop)**: Workshop: Lego-style modular CV in LaTeX · 2026
 - **[homeserver-ssh-anywhere](https://github.com/bluehawana/homeserver-ssh-anywhere)**: Step-by-step guide for remote SSH access to Mac via Cloudflare Tunnel with browser-based terminal rendering
-- **[android15-aosp-tesing-graid-nvme](https://github.com/bluehawana/android15-aosp-tesing-graid-nvme)**: Android 15 (AOSP) clean builds on on-prem servers: NVMe vs a GRAID card in different combinations, measured to find the fastest build setup
-- **[storagemonitor-js-crawler-heroku](https://github.com/bluehawana/storagemonitor-js-crawler-heroku)**: MEPIFORM automation system built with Node.js - Automated product ordering and monitoring for Oriola4Care using Playwright and Express dashboard
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>

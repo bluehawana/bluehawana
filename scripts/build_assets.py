@@ -24,9 +24,25 @@ THEMES = {
 }
 
 LANG_COLORS = {"Python": "#3572A5", "Kotlin": "#A97BFF", "C#": "#178600", "HTML": "#e34c26",
-               "TypeScript": "#3178c6", "Swift": "#F05138", "Shell": "#89e051"}
+               "TypeScript": "#3178c6", "Swift": "#F05138", "Shell": "#89e051", "PowerShell": "#012456"}
 
 REPOS = [
+    ("supportbot", "SupportChatBot-RAG-LLM-Demo",
+     "Self-hosted RAG assistant for an IT support line: grounded answers with sources and "
+     "honest confidence. Used daily by two teams, ticket time down 35%.",
+     "C# · .NET 10", ["RAG", "Production", "Local LLM"]),
+    ("devbot", "DevBot-Teams-LLM-Demo",
+     "Teams bot doing the first pass of every Azure DevOps pull request review on local "
+     "LLMs. Senior review time from about 6 hours to 60 minutes.",
+     "Python", ["Code review", "Teams", "Azure DevOps"]),
+    ("claimai", "ClaimAI-Agent-Hackathon-Demo",
+     "Agent that drafts and pre-checks warranty claims for truck workshop invoicers: an "
+     "orchestrator and six sub-agents. HackDay 2026, 2nd of 16 teams.",
+     "C# · .NET 10", ["Agents", "Vision", "Automotive"]),
+    ("ops", "Ops-Monitoring-Prometheus-Grafana-Demo",
+     "Ops toolkit for an enterprise .NET/IIS app: Prometheus and Grafana, uptime probes, a "
+     "Windows service watchdog and a credential-expiry monitor.",
+     "Python · PowerShell", ["Prometheus", "Grafana", "Azure"]),
     ("codriver", "CoDriver-LLM-TTS-Demo",
      "Three AI agents on one truck record: a voice co-driver in the cab, a service-desk agent "
      "and a fleet-office agent. Local LLM with 30+ tools, about 1 s per voice turn.",
@@ -39,10 +55,6 @@ REPOS = [
      "A model gateway for Claude Code and other clients: switch between 180+ NVIDIA NIM "
      "models in under a second, with a compatibility report for all 182.",
      "Python", ["LLM gateway", "Tooling"]),
-    ("qwen4-eval", "qwen4-35b-a3b-m5max-eval",
-     "Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max: llama.cpp vs MLX, "
-     "speed, memory and coding-agent tasks. Every number is a real run.",
-     "Python", ["Evals", "Benchmarks"]),
     ("invoice", "python-next-invoice-processer",
      "Built for a restaurant in Gothenburg that uses it every month: Stripe API and email "
      "invoices, a vision model reads handwritten amounts. 32 of 32 matched.",
@@ -55,10 +67,6 @@ REPOS = [
      "Failover load balancer outside the server room: on-prem primary, Azure VM backup, "
      "automatic switch back. HAProxy, a .NET controller and Grafana.",
      "C# · Shell", ["Azure", "SRE", "HAProxy"]),
-    ("jobhunter", "JobHunter-Python-TypeScript-GmailRestAPI",
-     "My own job pipeline: reads job alerts from Gmail, builds a tailored LaTeX CV and "
-     "cover letter from reusable bricks, and scores each one against the ATS keywords.",
-     "Python · TypeScript", ["Automation", "LLM", "LaTeX"]),
 ]
 
 

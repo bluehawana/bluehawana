@@ -21,9 +21,9 @@ SKIP = {
 # Already shown as cards in the Featured repos section.
 FEATURED = {
     "CoDriver-LLM-TTS-Demo", "Qwen3.827B-SGLang-mpbm5max", "nvidia-nim-switch-python",
-    "qwen4-35b-a3b-m5max-eval", "python-next-invoice-processer",
-    "FleetManagement-DotNet-React-SQLServer", "hybrid-loadbalancer-azure-onprem",
-    "JobHunter-Python-TypeScript-GmailRestAPI",
+    "python-next-invoice-processer", "FleetManagement-DotNet-React-SQLServer",
+    "hybrid-loadbalancer-azure-onprem", "SupportChatBot-RAG-LLM-Demo", "DevBot-Teams-LLM-Demo",
+    "ClaimAI-Agent-Hackathon-Demo", "Ops-Monitoring-Prometheus-Grafana-Demo",
 }
 README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
 
