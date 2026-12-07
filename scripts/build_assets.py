@@ -44,8 +44,8 @@ REPOS = [
      "speed, memory and coding-agent tasks. Every number is a real run.",
      "Python", ["Evals", "Benchmarks"]),
     ("invoice", "python-next-invoice-processer",
-     "Built for a real customer, our family restaurant: Stripe API and email invoices, a "
-     "vision model reads handwritten amounts, everything reconciled. 32 of 32 matched.",
+     "Built for a restaurant in Gothenburg that uses it every month: Stripe API and email "
+     "invoices, a vision model reads handwritten amounts. 32 of 32 matched.",
      "Python · TypeScript", ["FastAPI", "Next.js", "Vision"]),
     ("fleet", "FleetManagement-DotNet-React-SQLServer",
      "Fleet management on real US DOT data: .NET 8 API, Next.js front end, PostgreSQL "
@@ -69,9 +69,11 @@ BUTTONS = [
     ("x", "X", "x"),
     ("demo", "Watch the CoDriver demo", "play"),
     ("all-repos", "All repositories", "arrow"),
+    ("appstore", "App Store", "phone"),
+    ("googleplay", "Google Play", "phone"),
 ]
 
-SECTIONS = ["work", "repos", "shipped", "facts", "roles"]
+SECTIONS = ["work", "repos", "shipped", "facts", "roles", "apps"]
 THEME_ICONS = ["platform", "agents", "cloud"]
 
 
@@ -108,7 +110,7 @@ def banner(t):
             f'<rect x="80" y="92" width="64" height="8" rx="4" fill="{t["accent"]}"/>'
             f'<text x="80" y="178" font-size="68" font-weight="700" fill="{t["text"]}">Harvad Li</text>'
             f'<text x="80" y="232" font-size="32" font-weight="600" fill="{t["accent"]}">AI Platform · Full-Stack · Forward Deployed Engineer</text>'
-            f'<text x="80" y="278" font-size="26" fill="{t["muted"]}">I ship AI to real users: agents, LLM platforms, web and mobile apps</text>'
+            f'<text x="80" y="278" font-size="26" fill="{t["muted"]}">I ship AI to real users: agents, LLM platforms, cars, web and mobile apps</text>'
             f'<text x="80" y="330" font-size="22" fill="{t["muted"]}">Gothenburg, Sweden  ·  bluehawana.com</text>')
     return svg(1600, 400, body)
 
@@ -124,11 +126,13 @@ def glyph(kind, x, y, s, col):
         "hf": '<circle cx="12" cy="12" r="9"/><path d="M8.5 10v.01M15.5 10v.01M8 14.5c1 1.5 2.4 2.2 4 2.2s3-.7 4-2.2"/>',
         "x": '<path d="M5 4l14 16M19 4L5 20"/>',
         "play": '<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',
+        "phone": '<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
         "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
         "work": '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/>',
         "repos": '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',
         "shipped": '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/>',
         "facts": '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+        "apps": '<rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/>',
         "agents": '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2l2.4 7.6M15.7 8.2l-2.4 7.6M8.5 7h7"/>',
         "platform": '<rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 10v4"/>',
         "roles": '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>',
