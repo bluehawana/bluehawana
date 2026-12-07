@@ -83,6 +83,9 @@ Tool-calling agents, RAG and voice, built next to the people who use them and me
 <a href="https://github.com/bluehawana/CV-Bricks-ATS-Generator-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/cvbricks-dark.png"><img alt="CV-Bricks-ATS-Generator-Demo: tailored, ATS-checked CVs from reusable LaTeX bricks" src="./assets/repos/cvbricks-light.png" width="48%"></picture></a>&nbsp;
 <a href="https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/qwen4-eval-dark.png"><img alt="qwen4-35b-a3b-m5max-eval: day-one model benchmarks on a MacBook Pro M5 Max" src="./assets/repos/qwen4-eval-light.png" width="48%"></picture></a>
 </p>
+<p>
+<a href="https://github.com/bluehawana/github-portfolio-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/portfolio-toolkit-dark.png"><img alt="github-portfolio-toolkit: generated profile cards, full-history secret scan, README polish and CI repair playbook" src="./assets/repos/portfolio-toolkit-light.png" width="48%"></picture></a>
+</p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-apps-dark.png"><img alt="" src="./assets/icons/head-apps-light.png" height="24" align="top"></picture>&nbsp; Apps I've built and shipped
 
@@ -113,11 +116,11 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
 <!-- RECENT-REPOS:START -->
-- **[sleep-mac-sh](https://github.com/bluehawana/sleep-mac-sh)**: Stop MacBook battery drain with the lid closed: find what wakes your Mac in the dark (diagnose.sh) and switch it off on sleep, back on at wake.
-- **[SchartecMove1000-esp32-autopilot-garage](https://github.com/bluehawana/SchartecMove1000-esp32-autopilot-garage)**: ESPHome firmware and Home Assistant config that auto-opens and closes a Schartec Move 1000 garage door from an ESP32
-- **[homebrew-tap](https://github.com/bluehawana/homebrew-tap)**: Homebrew tap for bluehawana's Mac apps: the Smart Charging menu bar charger monitor (cask)
-- **[appstore-screenshot-forapps](https://github.com/bluehawana/appstore-screenshot-forapps)**: Generate Mac App Store screenshots (16:10, flattened RGB) from real app captures with one dependency-free Swift script
-- **[mac-smartcharging-monitor](https://github.com/bluehawana/mac-smartcharging-monitor)**: macOS menu bar app that shows the wattage your charger actually delivers and names the cable, port or charger limiting it
+- **[ichibanbiz-website-onlinesys](https://github.com/bluehawana/ichibanbiz-website-onlinesys)**: Self-hosted restaurant website and ordering system: Stripe and Swish payments, kitchen screen, kiosk. Node.js
+- **[LC105-revival-threejs-next](https://github.com/bluehawana/LC105-revival-threejs-next)**: Browser 3D tribute to classic 4WD icons: Three.js museum gallery and a Dakar arcade rally game, built with Next.js
+- **[vibe-business-llm](https://github.com/bluehawana/vibe-business-llm)**: Conversational website and ordering platform for restaurants: Claude site builder, Stripe/Zettle, kitchen screens
+- **[cv-workshop](https://github.com/bluehawana/cv-workshop)**: Workshop for Chinese speakers: build a modular LaTeX CV, compile it on Overleaf and push it to your own GitHub fork
+- **[DjiMic3-Gemini-Obsidian-VoiceCapsule](https://github.com/bluehawana/DjiMic3-Gemini-Obsidian-VoiceCapsule)**: Transcribe voice recordings with Google Gemini and save them as Obsidian notes, via CLI or a FastAPI web app
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>

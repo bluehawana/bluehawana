@@ -47,6 +47,10 @@ REPOS = [
      "Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max: llama.cpp vs MLX, "
      "speed, memory and coding-agent tasks. Every number is a real run.",
      "Python", ["Evals", "Benchmarks"]),
+    ("portfolio-toolkit", "github-portfolio-toolkit",
+     "Make a GitHub account recruiter-ready: generated profile cards, a full-history secret "
+     "scan of 214 repos, agent-driven README polish and a CI repair playbook.",
+     "Python · Shell", ["Claude Code", "gitleaks", "Actions"]),
     ("ops", "Ops-Monitoring-Prometheus-Grafana-Demo",
      "Ops toolkit for an enterprise .NET/IIS app: Prometheus and Grafana, uptime probes, a "
      "Windows service watchdog and a credential-expiry monitor.",

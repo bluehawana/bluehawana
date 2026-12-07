@@ -24,7 +24,7 @@ FEATURED = {
     "python-next-invoice-processer", "FleetManagement-DotNet-React-SQLServer",
     "hybrid-loadbalancer-azure-onprem", "SupportChatBot-RAG-LLM-Demo", "DevBot-Teams-LLM-Demo",
     "ClaimAI-Agent-Hackathon-Demo", "Ops-Monitoring-Prometheus-Grafana-Demo",
-    "CV-Bricks-ATS-Generator-Demo", "qwen4-35b-a3b-m5max-eval",
+    "CV-Bricks-ATS-Generator-Demo", "qwen4-35b-a3b-m5max-eval", "github-portfolio-toolkit",
 }
 README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
 
