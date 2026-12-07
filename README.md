@@ -111,7 +111,7 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 - **Volvo Group:** [first RAG system in my department](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo), used daily by two teams, ticket processing time down 35%. [AI pull-request review](https://github.com/bluehawana/DevBot-Teams-LLM-Demo) cut senior review time from about 6 hours to 60 minutes.
 - **ECARX:** cloud spend down 35% (56,000 to 36,780 SEK a month), deploy time down 60%, MTTR down 35%, and an Android 15 clean build in 7.78 minutes, the company record.
 - **Apps in the stores:** a takeaway-ordering app for a Gothenburg restaurant, published on the App Store and Google Play, plus its staff app and invoice reconciliation.
-- **Certifications:** AWS Solutions Architect Associate · AWS Developer Associate · AWS Data Analytics Specialty · Azure AZ-900 · CNCF scholarship (CKAD).
+- **Certifications:** Azure AZ-900 · CNCF scholarship (CKAD) · AWS Solutions Architect Associate, Developer Associate and Data Analytics Specialty (held 2022–2025).
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
