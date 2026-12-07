@@ -24,6 +24,7 @@ FEATURED = {
     "python-next-invoice-processer", "FleetManagement-DotNet-React-SQLServer",
     "hybrid-loadbalancer-azure-onprem", "SupportChatBot-RAG-LLM-Demo", "DevBot-Teams-LLM-Demo",
     "ClaimAI-Agent-Hackathon-Demo", "Ops-Monitoring-Prometheus-Grafana-Demo",
+    "CV-Bricks-ATS-Generator-Demo", "qwen4-35b-a3b-m5max-eval",
 }
 README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
 
@@ -44,6 +45,9 @@ def main():
              if not r["fork"] and not r["archived"] and not r["private"]
              and r.get("description") and r["name"] not in SKIP | FEATURED
              and not r["name"].lower().startswith("skills-")]
+    # Newest projects first. Sorting by creation, not by last push, keeps
+    # README touch-ups on old repos from showing up as "recently shipped".
+    repos.sort(key=lambda r: r["created_at"], reverse=True)
     lines = []
     for r in repos[:COUNT]:
         desc = r["description"].strip().replace("|", "/")

@@ -26,7 +26,7 @@ Right now I'm a Full-Stack Developer & AI Solution Engineer (consultant) at Volv
 |---|---|---|
 | **AI Platform Engineer** | [Qwen 27B serving gateway](https://github.com/bluehawana/Qwen3.827B-SGLang-mpbm5max) · [NVIDIA NIM Switch](https://github.com/bluehawana/nvidia-nim-switch-python) · [Qwen4 day-one eval](https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval) | Model serving with admission control and metrics, a multi-model gateway, and benchmarks measured on real hardware |
 | **Forward Deployed Engineer** | [SupportChatBot](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo) · [ClaimAI agent](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) · [DevBot](https://github.com/bluehawana/DevBot-Teams-LLM-Demo) · [CoDriver demo](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) | AI built next to the people who use it: support engineers, workshop invoicers, developers and truck drivers, with measured results |
-| **Full-Stack Engineer** | [Fleet Management](https://github.com/bluehawana/FleetManagement-DotNet-React-SQLServer) · [Invoice system](https://github.com/bluehawana/python-next-invoice-processer) · [SmrtMart (Go + Stripe)](https://github.com/bluehawana/smrtmart-backend-go-racknerd) | .NET, Python, Go and TypeScript back ends; Next.js and React front ends; Postgres; payments |
+| **Full-Stack Engineer** | [Fleet Management](https://github.com/bluehawana/FleetManagement-DotNet-React-SQLServer) · [Invoice system](https://github.com/bluehawana/python-next-invoice-processer) · [CV Bricks (live: jobs.bluehawana.com)](https://github.com/bluehawana/CV-Bricks-ATS-Generator-Demo) · [SmrtMart (Go + Stripe)](https://github.com/bluehawana/smrtmart-backend-go-racknerd) | .NET, Python, Go and TypeScript back ends; Next.js and React front ends; Postgres; payments; an LLM product in daily use |
 | **Mobile / app building** | [Ichibangbg on the App Store](https://apps.apple.com/se/app/ichibangbg/id6840530861) · [on Google Play](https://play.google.com/store/apps/details?id=biz.ichiban.app) | A React Native (Expo) ordering app I built and published to both stores, with its staff app and the back end behind it |
 | **Automotive software** | [CoDriver on Android Automotive](https://github.com/bluehawana/CoDriver-LLM-TTS-Demo) · [ClaimAI for truck workshops](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo) · [AOSP 15 build on NVMe vs GRAID](https://github.com/bluehawana/android15-aosp-tesing-graid-nvme) | In-cab voice agent on an AAOS head unit for trucks; warranty claims for truck workshops; Android build infrastructure from ECARX |
 | **Platform / DevOps** | [Ops monitoring toolkit](https://github.com/bluehawana/Ops-Monitoring-Prometheus-Grafana-Demo) · [Hybrid failover load balancer](https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem) | Prometheus and Grafana, uptime probes, Windows service and credential automation; Azure + on-prem failover with HAProxy |
@@ -79,6 +79,10 @@ Tool-calling agents, RAG and voice, built next to the people who use them and me
 <a href="https://github.com/bluehawana/Ops-Monitoring-Prometheus-Grafana-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/ops-dark.png"><img alt="Ops-Monitoring-Prometheus-Grafana-Demo: Prometheus, Grafana and Windows server automation" src="./assets/repos/ops-light.png" width="48%"></picture></a>&nbsp;
 <a href="https://github.com/bluehawana/hybrid-loadbalancer-azure-onprem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/hybrid-lb-dark.png"><img alt="hybrid-loadbalancer-azure-onprem: on-prem primary, Azure backup failover" src="./assets/repos/hybrid-lb-light.png" width="48%"></picture></a>
 </p>
+<p>
+<a href="https://github.com/bluehawana/CV-Bricks-ATS-Generator-Demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/cvbricks-dark.png"><img alt="CV-Bricks-ATS-Generator-Demo: tailored, ATS-checked CVs from reusable LaTeX bricks, live at jobs.bluehawana.com" src="./assets/repos/cvbricks-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/qwen4-eval-dark.png"><img alt="qwen4-35b-a3b-m5max-eval: day-one model benchmarks on a MacBook Pro M5 Max" src="./assets/repos/qwen4-eval-light.png" width="48%"></picture></a>
+</p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-apps-dark.png"><img alt="" src="./assets/icons/head-apps-light.png" height="24" align="top"></picture>&nbsp; Apps I've built and shipped
 
@@ -109,15 +113,15 @@ React Native (Expo) on iOS and Android, a separate staff app, and the back end b
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
 <!-- RECENT-REPOS:START -->
-- **[qwen4-35b-a3b-m5max-eval](https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval)**: Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max (128 GB): llama.cpp and MLX, speed, memory and coding-agent tasks, against Qwen3.8-27B
-- **[JobHunter-Python-TypeScript-GmailRestAPI](https://github.com/bluehawana/JobHunter-Python-TypeScript-GmailRestAPI)**: Job application pipeline: reads job alerts from Gmail, builds tailored LaTeX CVs and cover letters from reusable bricks, and scores them against ATS keywords
 - **[sleep-mac-sh](https://github.com/bluehawana/sleep-mac-sh)**: Stop MacBook battery drain with the lid closed: find what wakes your Mac in the dark (diagnose.sh) and switch it off on sleep, back on at wake.
-- **[cv-workshop](https://github.com/bluehawana/cv-workshop)**: Workshop: Lego-style modular CV in LaTeX · 2026
-- **[homeserver-ssh-anywhere](https://github.com/bluehawana/homeserver-ssh-anywhere)**: Step-by-step guide for remote SSH access to Mac via Cloudflare Tunnel with browser-based terminal rendering
+- **[SchartecMove1000-esp32-autopilot-garage](https://github.com/bluehawana/SchartecMove1000-esp32-autopilot-garage)**: ESPHome firmware and Home Assistant config that auto-opens and closes a Schartec Move 1000 garage door from an ESP32
+- **[homebrew-tap](https://github.com/bluehawana/homebrew-tap)**: Homebrew tap for bluehawana's Mac apps: the Smart Charging menu bar charger monitor (cask)
+- **[appstore-screenshot-forapps](https://github.com/bluehawana/appstore-screenshot-forapps)**: Generate Mac App Store screenshots (16:10, flattened RGB) from real app captures with one dependency-free Swift script
+- **[mac-smartcharging-monitor](https://github.com/bluehawana/mac-smartcharging-monitor)**: macOS menu bar app that shows the wattage your charger actually delivers and names the cable, port or charger limiting it
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>
 
 ---
 
-Based in Gothenburg with Swedish permanent residence, so no visa sponsorship is needed. I work in English, Swedish (B2) and Chinese (native). I also teach: [a workshop on building a modular CV in LaTeX](https://github.com/bluehawana/cv-workshop).
+Based in Gothenburg with Swedish permanent residence, so no visa sponsorship is needed. I work in English, Swedish (B2) and Chinese (native). I also teach: [a workshop on building a modular CV in LaTeX](https://github.com/bluehawana/cv-workshop), the idea behind [CV Bricks](https://github.com/bluehawana/CV-Bricks-ATS-Generator-Demo).

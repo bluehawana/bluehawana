@@ -39,6 +39,14 @@ REPOS = [
      "Agent that drafts and pre-checks warranty claims for truck workshop invoicers: an "
      "orchestrator and six sub-agents. HackDay 2026, 2nd of 16 teams.",
      "C# · .NET 10", ["Agents", "Vision", "Automotive"]),
+    ("cvbricks", "CV-Bricks-ATS-Generator-Demo",
+     "Tailored CVs and cover letters from 56 reusable LaTeX bricks, checked the way an ATS "
+     "reads them. Live web app at jobs.bluehawana.com.",
+     "Python · TypeScript", ["LLM", "LaTeX", "ATS"]),
+    ("qwen4-eval", "qwen4-35b-a3b-m5max-eval",
+     "Day-one measurements of Qwen4-35B-A3B on a MacBook Pro M5 Max: llama.cpp vs MLX, "
+     "speed, memory and coding-agent tasks. Every number is a real run.",
+     "Python", ["Evals", "Benchmarks"]),
     ("ops", "Ops-Monitoring-Prometheus-Grafana-Demo",
      "Ops toolkit for an enterprise .NET/IIS app: Prometheus and Grafana, uptime probes, a "
      "Windows service watchdog and a credential-expiry monitor.",
