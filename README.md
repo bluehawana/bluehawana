@@ -17,7 +17,7 @@ Right now I'm a Full-Stack Developer & AI Solution Engineer (consultant) at Volv
 <a href="https://www.linkedin.com/in/hzl/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.png"><img alt="LinkedIn" src="./assets/buttons/linkedin-light.png" height="34"></picture></a>&nbsp;
 <a href="https://huggingface.co/bluehawana"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/huggingface-dark.png"><img alt="Hugging Face" src="./assets/buttons/huggingface-light.png" height="34"></picture></a>&nbsp;
 <a href="https://x.com/bluehawana"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/x-dark.png"><img alt="X" src="./assets/buttons/x-light.png" height="34"></picture></a>&nbsp;
-<a href="https://github.com/bluehawana/CoDriver-LLM-TTS-Demo#watch-the-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/demo-dark.png"><img alt="Watch the CoDriver demo (10 minutes)" src="./assets/buttons/demo-light.png" height="34"></picture></a>
+<a href="https://bluehawana.com/codriver/demo/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/demo-dark.png"><img alt="Watch the CoDriver demo (3 minutes)" src="./assets/buttons/demo-light.png" height="34"></picture></a>
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-roles-dark.png"><img alt="" src="./assets/icons/head-roles-light.png" height="24" align="top"></picture>&nbsp; Came here from my CV? Start here
