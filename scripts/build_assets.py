@@ -91,6 +91,7 @@ BUTTONS = [
     ("all-repos", "All repositories", "arrow"),
     ("appstore", "App Store", "phone"),
     ("googleplay", "Google Play", "phone"),
+    ("realtv", "realtvplayer.app", "globe"),
 ]
 
 SECTIONS = ["work", "repos", "shipped", "facts", "roles", "apps"]

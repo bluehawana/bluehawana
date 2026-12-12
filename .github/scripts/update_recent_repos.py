@@ -26,6 +26,7 @@ FEATURED = {
     "python-next-invoice-processer", "FleetManagement-DotNet-React-SQLServer",
     "hybrid-loadbalancer-azure-onprem",
     "CV-Bricks-ATS-Generator-Demo", "qwen4-35b-a3b-m5max-eval", "github-portfolio-toolkit",
+    "realtvplayer-site",  # shown under "Apps I've built and shipped"
 }
 README = os.path.join(os.path.dirname(__file__), "..", "..", "README.md")
 
