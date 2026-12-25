@@ -127,6 +127,7 @@ Swift and SwiftUI, one codebase for four platforms. Two playback engines (AVKit 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-shipped-dark.png"><img alt="" src="./assets/icons/head-shipped-light.png" height="24" align="top"></picture>&nbsp; Recently shipped
 
 <!-- RECENT-REPOS:START -->
+- **[villa-wifi-10x](https://github.com/bluehawana/villa-wifi-10x)**: How a three-floor villa's Wi-Fi got 10 times faster in two days: what was wrong, what fixed it, measurements before and after, and a read-only health check script.
 - **[typess](https://github.com/bluehawana/typess)**: Voice dictation for macOS that runs entirely on your Mac: hold a key, speak, and proofread text is typed for you.
 - **[profile-optimizing-skill](https://github.com/bluehawana/profile-optimizing-skill)**: Claude Code skill: make a GitHub profile, LinkedIn profile and personal website tell one consistent, checkable story, with a script that checks the live pages
 - **[RealTVPlayer-SwiftUI-Demo](https://github.com/bluehawana/RealTVPlayer-SwiftUI-Demo)**: RealTV Player: SwiftUI media player for iPhone, iPad, Apple TV and Mac, with two playback engines and iCloud sync. Demo write-up
@@ -134,7 +135,6 @@ Swift and SwiftUI, one codebase for four platforms. Two playback engines (AVKit 
 - **[ClaimAI-Agent-Hackathon-Demo](https://github.com/bluehawana/ClaimAI-Agent-Hackathon-Demo)**: AI agent that drafts and pre-checks truck workshop warranty claims. Hackathon prototype, 2nd of 16 teams. Demo write-up
 - **[DevBot-Teams-LLM-Demo](https://github.com/bluehawana/DevBot-Teams-LLM-Demo)**: Teams bot and CLI for first-pass AI review of Azure DevOps pull requests on self-hosted LLMs. Design write-up
 - **[SupportChatBot-RAG-LLM-Demo](https://github.com/bluehawana/SupportChatBot-RAG-LLM-Demo)**: Self-hosted RAG support assistant (.NET, local LLMs): grounded Confluence answers with honest confidence. Demo write-up
-- **[sleep-mac-sh](https://github.com/bluehawana/sleep-mac-sh)**: Stop MacBook battery drain with the lid closed: find what wakes your Mac in the dark (diagnose.sh) and switch it off on sleep, back on at wake.
 <!-- RECENT-REPOS:END -->
 
 <a href="https://github.com/bluehawana?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/all-repos-dark.png"><img alt="All repositories" src="./assets/buttons/all-repos-light.png" height="34"></picture></a>
